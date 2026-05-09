@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN"
+  "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <!-- Photo Library -->
+    <key>NSPhotoLibraryUsageDescription</key>
+    <string>SnapCast reads your photos to detect events and create social content. Nothing leaves your device without your approval.</string>
+
+    <key>NSPhotoLibraryAddUsageDescription</key>
+    <string>SnapCast saves edited content back to your library before posting.</string>
+
+    <!-- Location (for event grouping — used only locally) -->
+    <key>NSLocationWhenInUseUsageDescription</key>
+    <string>SnapCast uses location to group photos by place and suggest event names. This data never leaves your device.</string>
+
+    <!-- Microphone (for Reel audio recording — Phase 5) -->
+    <key>NSMicrophoneUsageDescription</key>
+    <string>SnapCast can record voiceover audio for Reels. Audio stays on-device until you approve the post.</string>
+
+    <!-- Camera (optional future: capture directly) -->
+    <key>NSCameraUsageDescription</key>
+    <string>SnapCast can capture photos directly for instant post creation.</string>
+</dict>
+</plist>

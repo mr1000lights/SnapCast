@@ -1,0 +1,35 @@
+# Xcode
+*.xcworkspace/xcuserdata/
+*.xcodeproj/xcuserdata/
+*.xcodeproj/project.xcworkspace/xcuserdata/
+DerivedData/
+*.pbxuser
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+!default.pbxuser
+!default.mode1v3
+!default.mode2v3
+!default.perspectivev3
+
+# Build
+build/
+*.o
+*.d
+
+# CocoaPods (not used but just in case)
+Pods/
+Podfile.lock
+
+# SPM
+.build/
+.swiftpm/
+
+# macOS
+.DS_Store
+*.swp
+
+# API keys / secrets (NEVER commit these)
+*.env
+Secrets.swift
+Config.xcconfig
